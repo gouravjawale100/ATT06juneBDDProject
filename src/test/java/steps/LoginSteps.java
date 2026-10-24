@@ -10,6 +10,7 @@ public class LoginSteps {
 	public void navToLogin()
 	{
 		System.out.println("Navigated to login page!!!");
+		System.out.println("Navigated to login page!!!");
 	}
 
 	@When("I enter the username")
