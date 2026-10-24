@@ -10,7 +10,7 @@ public class HomePage extends BasePage {
 	WebDriver driver;
 	
 	
-	@FindBy(xpath = "//*[@id='nav-cart']")
+	@FindBy(xpath = "//*[@id='nav-cart123']")
 	private WebElement cartIcon;
 	
 	@FindBy(xpath = "//*[@alt='Pools']/parent::a")
