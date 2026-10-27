@@ -32,7 +32,11 @@ public class ApplicationHooks {
 		{
 			browserNameValue = browserNameFromCommandPrompt;
 		}
-		
+
+
+		String environmentValue  = System.getProperty("env");
+
+		System.out.println("The value of env received is :"+environmentValue);
 		
 		WebDriver driver = df.initBrowser(browserNameValue);
 		
