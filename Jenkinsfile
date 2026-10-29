@@ -48,7 +48,7 @@ pipeline {
 
             post { 
         always { 
-           emailext attachLog: true, attachmentsPattern: 'chrome/target/cucumberreport/report_*.html,firefox/target/cucumberreport/report_*.html' body: '''<div style="font-family: Arial, sans-serif; color: #2C3E50; line-height: 1.6;">
+           emailext attachLog: true, attachmentsPattern: 'chrome/target/cucumberreport/report_*.html,firefox/target/cucumberreport/report_*.html', body: '''<div style="font-family: Arial, sans-serif; color: #2C3E50; line-height: 1.6;">
   <p>👋 <strong>Hi Team,</strong></p>
 
   <p>
